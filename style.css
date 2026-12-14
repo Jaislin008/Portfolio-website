@@ -395,7 +395,7 @@ header {
 }
 
 .marquee-group span::after {
-    content: "✦";
+    content: "⭐";
     color: var(--marigold);
     font-size: 1rem;
     margin-left: 28px;
